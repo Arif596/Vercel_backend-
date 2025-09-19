@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pant & Shirt Product Card</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .product-card {
+        width: 320px;
+        border-radius: 10px;
+        overflow: hidden;
+        background-color: #fff;
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .product-card:hover {
+        transform: scale(1.03);
+      }
+
+      .product-image {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .product-info {
+        padding: 16px;
+      }
+
+      .product-title {
+        font-size: 22px;
+        margin-bottom: 8px;
+        color: #333;
+      }
+
+      .product-description {
+        font-size: 14px;
+        color: #555;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="product-card">
+      <img src="**thumnail**`" alt="Pant Shirt Combo" class="product-image" />
+
+      <div class="product-info">
+        <h2 class="product-title">**title**</h2>
+        <p class="product-description">**Description**</p>
+        <p class="product-price">**Price**</p>
+        <p class="product-discount">**discount**</p>
+      </div>
+    </div>
+  </body>
+</html>
